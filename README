@@ -1,0 +1,14 @@
+# Linux Inspection Script
+
+inspect.sh is a lightweight system inspection script that provides a quick system snapshot of:
+
+-user identitiy and privledges
+-active sessions
+-system uptime and load
+-memory and swap usage
+-disk usage
+-top CPU and memory consuming processes
+
+##Usage 
+````bash
+bash inspect.sh
