@@ -1,4 +1,5 @@
 # Linux Inspection Script
+#Goal is not to replace monitoring tools, but to providea fast, human-readable snapshot when entering a new linux environment
 
 inspect.sh is a lightweight system inspection script that provides a quick system snapshot of:
 
